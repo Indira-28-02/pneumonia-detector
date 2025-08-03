@@ -1,10 +1,5 @@
-venv/
-__pycache__/
 *.h5
+chest_xray/
 .DS_Store
-*.pyc
-"venv/" 
-"__pycache__/" 
-"*.h5" 
-"*.pyc" 
-".DS_Store" 
+__pycache__/
+venv
